@@ -9,12 +9,11 @@ Organization-wide defaults for `vac-dev-team`.
 | `CONTRIBUTING.md` | Default contribution guide |
 | `.github/ISSUE_TEMPLATE/` | The two issue forms, Task and Break |
 | `.github/pull_request_template.md` | Default pull request template |
-| `.github/workflows/check.yml` | The check that judges pull requests in product repositories |
 
 ## Who can change this repository
 
 The owner and the maintainer App. Builder agents have no access.
 
-## How a change to `check.yml` takes effect
+## The required check is not here
 
-It does not take effect on merge. The organization ruleset "protected main" requires this workflow at one pinned commit. A newer version judges nothing until the owner moves that pin, once per release.
+The check that judges pull requests in product repositories, and the waivers it accepts, live in [`vac-dev-team/judge`](https://github.com/vac-dev-team/judge). The organization ruleset "protected main" runs it from there at one pinned commit.
